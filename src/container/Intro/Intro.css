@@ -14,7 +14,7 @@
 .app__video-overlay {
     position: absolute;
     inset: 0;
-    background: var(--color-blueLeonis);
+    /* background: var(--color-blueLeonis); */
     display: flex;
     align-items: center;
     justify-content: center;
