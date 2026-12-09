@@ -1,0 +1,275 @@
+
+.app__aboutus {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.app__aboutus-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    pointer-events: none;
+}
+
+.app__aboutus-overlay img {
+    width: clamp(220px, 30vw, 391px);
+    height: auto;
+    max-height: 415px;
+    object-fit: contain;
+    z-index: 0;
+}
+
+.app__aboutus-content {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 2;
+    gap: clamp(1rem, 3vw, 3rem);
+}
+
+.app__aboutus-content_about {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    flex-direction: column;
+    text-align: right;
+}
+
+.app__aboutus-content_knife {
+    flex-shrink: 0;
+    margin: 2rem clamp(1rem, 3vw, 4rem);
+}
+
+.app__aboutus-content_knife img {
+    height: clamp(400px, 55vw, 850px);
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.app__aboutus-content_history {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    text-align: left;
+}
+
+.app__aboutus-content_about p,
+.app__aboutus-content_history p {
+    margin: clamp(1rem, 2vw, 2rem) 0;
+    color: var(--color-grey);
+    line-height: 1.8;
+}
+
+/* Large screens */
+@media screen and (min-width: 2000px) {
+    .app__aboutus-content_knife img {
+        height: 1110px;
+    }
+
+    .app__aboutus-content_about p,
+    .app__aboutus-content_history p {
+        margin: 4rem 0;
+    }
+}
+
+/* Tablets and smaller laptops */
+@media screen and (max-width: 1024px) {
+    .app__aboutus-content {
+        gap: 1.5rem;
+    }
+
+    .app__aboutus-content_knife {
+        margin: 2rem 1rem;
+    }
+
+    .app__aboutus-content_knife img {
+        height: clamp(350px, 55vw, 600px);
+    }
+
+    .app__aboutus-content_about p,
+    .app__aboutus-content_history p {
+        font-size: 14px;
+    }
+}
+
+/* Tablets */
+@media screen and (max-width: 768px) {
+    .app__aboutus-content {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .app__aboutus-content_about,
+    .app__aboutus-content_history {
+        width: 100%;
+        align-items: center;
+        text-align: center;
+    }
+
+    .app__aboutus-content_knife {
+        margin: 1.5rem 0;
+    }
+
+    .app__aboutus-content_knife img {
+        height: clamp(300px, 65vw, 450px);
+    }
+
+    .app__aboutus-content_about p,
+    .app__aboutus-content_history p {
+        margin: 1rem 0;
+        max-width: 600px;
+    }
+
+    .app__aboutus-overlay img {
+        width: 65%;
+        max-height: 350px;
+    }
+}
+
+/* Mobile */
+@media screen and (max-width: 480px) {
+    .app__aboutus-content {
+        gap: 0.5rem;
+    }
+
+    .app__aboutus-content_about,
+    .app__aboutus-content_history {
+        padding: 0 0.5rem;
+    }
+
+    .app__aboutus-content_knife {
+        margin: 1rem 0;
+    }
+
+    .app__aboutus-content_knife img {
+        height: clamp(240px, 75vw, 340px);
+    }
+
+    .app__aboutus-content_about p,
+    .app__aboutus-content_history p {
+        font-size: 13px;
+        line-height: 1.7;
+        margin: 0.8rem 0;
+    }
+
+    .app__aboutus-overlay img {
+        width: 85%;
+        max-height: 280px;
+    }
+
+    .aboutus__image {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+}
+
+
+/* 
+.app__aboutus {
+    position: relative;
+}
+
+.app__aboutus-overlay {
+    position: absolute;
+    inset: 0;
+}
+
+.app__aboutus-overlay img {
+    width: 391px;
+    height: 415px;
+    z-index: 0;
+}
+
+.app__aboutus-content {
+    width: 100%;
+    z-index: 2;
+}
+
+.app__aboutus-content_about {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    flex-direction: column;
+
+    text-align: right;
+}
+
+.app__aboutus-content_knife {
+    margin: 2rem 4rem;
+}
+
+.app__aboutus-content_knife img {
+    height: 850px;
+}
+
+.app__aboutus-content_history {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+
+    text-align: left;
+}
+
+.app__aboutus-content_about p,
+.app__aboutus-content_history p {
+    margin: 2rem 0;
+    color: var(--color-grey);
+}
+
+
+@media screen and (min-width: 2000px) {
+    .app__aboutus-content_knife img {
+        height: 1110px;
+    }
+
+    .app__aboutus-content_about p,
+    .app__aboutus-content_history p {
+        margin: 4rem 0;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .app__aboutus-content {
+        flex-direction: column;
+    }
+
+    .app__aboutus-content_knife {
+        margin: 4rem 0;
+    }
+
+    .aboutus__image {
+        width: 100%;
+        height: auto;
+    }
+}
+
+@media screen and (max-width: 650px) {
+    .app__aboutus-overlay img {
+        width: 80%;
+        height: 320px;
+    }
+
+    .app__aboutus-content_knife img {
+        height: 400px;
+    }
+
+    .aboutus__image {
+        width: 100%;
+        height: auto;
+    }
+} */

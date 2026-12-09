@@ -1,0 +1,238 @@
+.app__gallery {
+    flex-direction: row;
+
+    background: var(--color-blueLeonis);
+    padding: 4rem 0 4rem 6rem;
+}
+
+.app__gallery-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+
+    min-width: 500px;
+    padding-right: 2rem;
+}
+
+.app__gallery-content button {
+    margin-top: 1rem;
+}
+
+.instagram__button {
+    color: var(--color-golden);
+    background: transparent;
+    font-family: var(--font-base);
+    font-weight: 900;
+    font-size: 1.2rem;
+    letter-spacing: 0.04em;
+    line-height: 28px;
+    padding: 0.5rem 1.5rem;
+    border-radius: 5px;
+    border: 1px solid var(--color-golden);
+    cursor: pointer;
+}
+
+.instagram__button:hover {
+    color: var(--color-white);
+}
+
+/* .app__gallery-images {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    max-width: 50%;
+    position: relative;
+} */
+
+.app__gallery-images {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    max-width: 50%;
+    min-width: 0;
+    position: relative;
+}
+
+/* .app__gallery-images_container {
+    display: flex;
+    flex-direction: row;
+    width: max-content;
+    overflow-x: scroll;
+    -ms-overflow-style: none;
+    scrollbar-width: none;  
+} */
+
+.app__gallery-images_container {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.app__gallery-images_container::-webkit-scrollbar {
+    display: none;
+}
+
+/* .app__gallery-images_card {
+    position: relative;
+    min-width: 301px;
+    height: 447px;
+    margin-right: 2rem;
+} */
+
+.app__gallery-images_card {
+    position: relative;
+    flex: 0 0 301px;
+    height: 447px;
+    margin-right: 2rem;
+    scroll-snap-align: start;
+}
+
+.gallery__image-icon {
+    position: absolute;
+    color: #fff;
+    font-size: 2rem;
+    opacity: 0;
+    transition: .5s ease;
+    cursor: pointer;
+}
+
+.app__gallery-images_card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 1;
+    transition: .5s ease;
+}
+
+.app__gallery-images_arrows {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 1rem;
+    position: absolute;
+    bottom: 5%;
+}
+
+.gallery__arrow-icon {
+    color: var(--color-golden);
+    font-size: 2rem;
+    cursor: pointer;
+    background: var(--color-black);
+    border-radius: 5px;
+}
+
+.gallery__arrow-icon:hover {
+    color: var(--color-white);
+}
+
+@media screen and (min-width: 2000px) {
+    .app__gallery-content button {
+        margin-top: 2rem;
+    }
+
+    .app__gallery-content {
+        min-width: 1000px;
+        padding-right: 4rem;
+    }
+
+    .app__gallery-images_card {
+        min-width: 400px;
+        height: 547px;
+    }
+}
+
+@media screen and (max-width: 1150px) {
+    /* .app__gallery {
+        flex-direction: column;
+    }
+
+    .app__gallery-images {
+        max-width: 100%;
+        margin: 5rem 0;
+    } */
+
+    .app__gallery {
+        flex-direction: column;
+        padding: 4rem;
+    }
+
+    .app__gallery-content {
+        min-width: 100%;
+    }
+
+    .app__gallery-images {
+        width: 100%;
+        max-width: 100%;
+        margin: 3rem 0;
+    }
+
+    .app__gallery-images_container {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 850px) {
+    /* .app__gallery {
+        padding: 4rem 0 4rem 4rem;
+    } */
+
+    .app__gallery {
+        padding: 4rem;
+    }
+
+    .app__gallery-images_card {
+        flex: 0 0 280px;
+        height: 380px;
+    }
+}
+
+@media screen and (max-width: 650px) {
+    /* .app__gallery {
+        padding: 4rem 0 4rem 2rem;
+    }  
+    
+    .app__gallery-content {
+        min-width: 100%;
+    }
+
+    .app__gallery-images_card {
+        min-width: 240px;
+        height: 320px;
+    } */
+
+    .app__gallery {
+        padding: 3rem 2rem;
+    }
+
+    .app__gallery-content {
+        min-width: 100%;
+    }
+
+    .app__gallery-images_card {
+        flex: 0 0 240px;
+        height: 320px;
+        margin-right: 1rem;
+    }
+}
+
+/* dodano: */
+@media screen and (max-width: 450px) {
+    .app__gallery {
+        padding: 3rem 1rem;
+    }
+
+    .app__gallery-images_card {
+        flex: 0 0 100%;
+        height: 350px;
+        margin-right: 1rem;
+    }
+}

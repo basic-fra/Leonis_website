@@ -1,0 +1,272 @@
+/* Reviews slider */
+#rooms {
+    scroll-margin-top: 40px;
+}
+.app__laurels_slider-wrapper {
+    width: 100%;
+    margin-top: 3rem;
+    position: relative;
+}
+
+.app__laurels_awards {
+    display: flex;
+    flex-direction: row;
+    gap: 1.2rem;
+
+    width: 100%;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+
+    padding: 0.5rem 0 1.5rem;
+    scroll-snap-type: x mandatory;
+}
+
+.app__laurels_awards::-webkit-scrollbar {
+    display: none;
+}
+
+/* Individual review card */
+
+.app__laurels_awards-card {
+    flex: 0 0 calc(66.666% - 0.75rem);
+    min-width: 0;
+    min-height: 260px;
+
+    border: 1px solid var(--color-golden);
+    border-radius: 18px;
+
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+
+    scroll-snap-align: start;
+    transition: 0.3s ease;
+}
+
+.app__laurels_awards-card:hover {
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.app__laurels_awards-card_content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+/* Review header */
+
+.review_header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    margin-bottom: 1.5rem;
+}
+
+.review_name {
+    font-size: 24px;
+    color: var(--color-golden);
+}
+
+.review_country {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.review_country img {
+    width: 22px;
+    height: 16px;
+    object-fit: cover;
+}
+
+.review_country span {
+    font-family: var(--font-alt);
+    color: var(--color-grey);
+    font-size: 13px;
+}
+
+/* Review text */
+
+.review_text {
+    color: var(--color-white);
+    font-size: 14px;
+    line-height: 1.8;
+    flex: 1;
+}
+
+.review_source {
+    color: var(--color-golden);
+    font-size: 12px;
+    margin-top: 1.5rem;
+}
+
+/* Navigation arrows */
+
+.app__laurels_arrows {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.laurels__arrow-icon {
+    color: var(--color-golden);
+    font-size: 2.2rem;
+    cursor: pointer;
+    border: 1px solid var(--color-golden);
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+.laurels__arrow-icon:hover {
+    color: var(--color-white);
+}
+
+/* Image and button */
+.rooms_wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 25px;
+    padding-left: 60px;
+    padding-top: 40px;
+}
+
+.rooms_wrapper img {
+    width: 480px;
+    border-radius: 5px;
+}
+
+.booking__button {
+    color: var(--color-golden);
+    background: transparent;
+    font-family: var(--font-base);
+    font-weight: 900;
+    font-size: 1.2rem;
+    letter-spacing: 0.04em;
+    line-height: 28px;
+    padding: 0.5rem 1.5rem;
+    border-radius: 5px;
+    border: 1px solid var(--color-golden);
+    cursor: pointer;
+}
+
+.booking__button:hover {
+    color: var(--color-white);
+}
+
+/* Responsive */
+
+@media screen and (max-width: 1150px) {
+    .app__laurels_awards-card {
+        flex: 0 0 calc(66.666% - 0.75rem);
+    }
+}
+
+@media screen and (max-width: 650px) {
+    .app__laurels_awards-card {
+        flex: 0 0 85%;
+        padding: 1.5rem;
+        min-height: 280px;
+    }
+
+    .app__laurels_slider-wrapper {
+        margin-top: 2rem;
+    }
+
+    .review_name {
+        font-size: 21px;
+    }
+
+    .rooms_wrapper {
+        padding-left: 0px;
+        padding-top: 40px;
+    }
+
+    .rooms_wrapper img {
+        width: 250px;
+    }
+}
+/* 
+.app__laurels_awards {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+
+    margin-top: 3rem;
+}
+
+.app__laurels_awards-card {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    min-width: 230px;
+
+    margin: 1rem;
+}
+
+.review_header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+}
+
+.review_name {
+  color: #DCCA87;
+  font-size: 24px;
+}
+
+.review_country {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #aaa;
+  font-family: var(--font-alt);
+  font-size: 13px;
+}
+
+.review_country img {
+  width: 21px;
+  height: 21px;
+  object-fit: cover;
+}
+
+.review_text {
+  color: #aaa;
+  font-size: 14px;
+  line-height: 1.7;
+  font-style: italic;
+}
+
+.review_source {
+  color: #DCCA87;
+  font-family: var(--font-alt);
+  font-size: 12px;
+  margin-top: 0.3rem;
+}
+
+@media screen and (min-width: 1900px) {
+    .app__laurels_awards-card {
+        min-width: 390px;
+    }
+}
+
+.app__laurels_awards-card_content {
+    display: flex;
+    flex-direction: column;
+    margin-left: 1rem;
+}
+
+@media screen and (max-width: 450px) {
+    .app__laurels_awards-card {
+        min-width: 100%;
+        margin: 1rem 0;
+    }
+} */
