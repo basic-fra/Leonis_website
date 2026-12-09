@@ -12,6 +12,7 @@ import leonis from '../assets/leonis.png';
 import logoLeonis from '../assets/logoLeonis.png';
 import logoLeonisGold from '../assets/logoLeonisGold.png';
 import menuLeonis from '../assets/menuLeonis.png';
+import mealPoster from '../assets/mealPoster.png';
 import ourHistory from '../assets/ourHistory.png';
 import overlaybg from '../assets/overlaybg.png';
 import spoon from '../assets/spoon.svg';
@@ -38,6 +39,7 @@ export default {
   logoLeonisGold,
   leonis,
   menuLeonis,
+  mealPoster,
   ourHistory,
   overlaybg,
   spoon,

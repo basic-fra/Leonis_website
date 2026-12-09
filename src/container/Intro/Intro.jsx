@@ -1,7 +1,7 @@
 
 import React from 'react';
 import { BsFillPlayFill, BsPauseFill } from 'react-icons/bs';
-
+import mealPoster from '../../assets/mealPoster.png';
 import { meal } from '../../constants';
 import './Intro.css';
 
@@ -26,14 +26,12 @@ const Intro = () => {
       <video
         ref={vidRef}
         src={meal}
+        poster={mealPoster}
         loop
         controls={false}
         muted
         playsInline
-        preload="auto"
-        onLoadedData={() => {
-          vidRef.current.pause();
-        }}
+        preload="metadata"
         onPlay={() => setPlayVideo(true)}
         onPause={() => setPlayVideo(false)}
       />
