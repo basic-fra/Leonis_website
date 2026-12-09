@@ -31,7 +31,7 @@ const Intro = () => {
         controls={false}
         muted
         playsInline
-        preload="metadata"
+        preload="none"
         onPlay={() => setPlayVideo(true)}
         onPause={() => setPlayVideo(false)}
       />
