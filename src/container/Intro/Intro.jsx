@@ -30,10 +30,6 @@ const Intro = () => {
         controls={false}
         muted
         playsInline
-        preload="auto"
-        onLoadedData={() => {
-          vidRef.current.pause();
-        }}
         onPlay={() => setPlayVideo(true)}
         onPause={() => setPlayVideo(false)}
       />
