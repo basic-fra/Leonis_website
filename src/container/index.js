@@ -5,7 +5,7 @@ import Gallery from './Gallery/Gallery';
 import Header from './Header/Header';
 import Intro from './Intro/Intro';
 import Rooms from './Rooms/Rooms';
-import SpecialMenu from './Menu/SpecialMenu';
+import Menu from './Menu/Menu';
 
 export {
   AboutUs,
@@ -15,5 +15,5 @@ export {
   Header,
   Intro,
   Rooms,
-  SpecialMenu,
+  Menu,
 };

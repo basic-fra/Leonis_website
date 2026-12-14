@@ -20,7 +20,7 @@ const AboutUs = () => (
       <div className="app__aboutus-content_history">
         <h1 className="headtext__cormorant">Our History</h1>
         <img src={images.spoon} alt="about_spoon" className="spoon__img" />
-        <p className="p__opensans">Inspired by Split’s centuries-old maritime heritage and rich Mediterranean traditions, Leonis reflects the city’s deep connection to the sea, culture, and gastronomy. Our story celebrates the timeless Dalmatian way of life.</p>
+        <p className="p__opensans" style={{ marginTop: '2.8rem', marginBottom: '2.8rem' }}>Inspired by Split’s centuries-old maritime heritage and rich Mediterranean traditions, Leonis reflects the city’s deep connection to the sea, culture, and gastronomy. Our story celebrates the timeless Dalmatian way of life.</p>
         <img src={images.ourHistory} alt="about_us" className="aboutus__image" />
       </div>
     </div>

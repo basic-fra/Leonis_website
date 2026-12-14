@@ -1,0 +1,127 @@
+.app__Menu {
+    flex-direction: column;
+    background: var(--color-blueLeonis);
+}
+
+.app__Menu-title {
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+/* MENU FILTERS */
+.app__Menu-filters {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    width: 100%;
+    margin: 1rem 0 2rem;
+}
+
+.app__Menu-filter {
+    padding: 0.65rem 1.6rem;
+    border: 1px solid var(--color-golden);
+    border-radius: 30px;
+    background: transparent;
+    color: var(--color-golden);
+    font-family: var(--font-base);
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.app__Menu-filter:hover,
+.app__Menu-filter.active {
+    background: var(--color-golden);
+    color: var(--color-blueLeonis);
+}
+
+/* MENU LAYOUT */
+.app__Menu-menu {
+    width: 100%;
+    margin: 1rem 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 4rem;
+    row-gap: 1.5rem;
+    align-items: start;
+}
+
+.app__Menu-category {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.app__Menu-menu_heading {
+    font-family: var(--font-base);
+    font-weight: 600;
+    font-size: 45px;
+    line-height: 52px;
+    letter-spacing: 0.04em;
+    color: var(--color-white);
+    text-align: center;
+    margin-bottom: 0;
+}
+
+.app__Menu_menu_items {
+    display: flex;
+    flex-direction: column;
+    margin: 0.8rem 0;
+    width: 100%;
+}
+
+/* CENTER SINGLE SELECTED CATEGORY */
+.app__Menu-menu.single-category {
+    grid-template-columns: 1fr;
+    justify-items: center;
+}
+
+.app__Menu-menu.single-category .app__Menu-category {
+    max-width: 800px;
+}
+
+@media screen and (min-width: 2000px) {
+    .app__Menu-menu {
+        column-gap: 6rem;
+    }
+
+    .app__Menu-menu_heading {
+        font-size: 55px;
+    }
+}
+
+@media screen and (max-width: 1150px) {
+    .app__Menu-menu {
+        grid-template-columns: 1fr;
+        row-gap: 1rem;
+    }
+}
+
+@media screen and (max-width: 650px) {
+    .app__Menu-menu_heading {
+        font-size: 35px;
+        line-height: 42px;
+    }
+
+    .app__Menu-menu {
+        row-gap: 0.5rem;
+    }
+
+    .app__Menu_menu_items {
+        margin: 0.5rem 0;
+    }
+
+    .app__Menu-filters {
+        gap: 0.6rem;
+        margin: 1rem 0 1.5rem;
+    }
+
+    .app__Menu-filter {
+        padding: 0.55rem 1rem;
+        font-size: 0.85rem;
+    }
+}

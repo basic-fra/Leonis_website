@@ -1,5 +1,6 @@
 import aboutUs from '../assets/aboutUs.png';
 import bg from '../assets/bg.png';
+import blade from '../assets/blade.png';
 import gallery01 from '../assets/gallery01.png';
 import gallery02 from '../assets/gallery02.png';
 import gallery03 from '../assets/gallery03.png';
@@ -28,6 +29,7 @@ import quote from '../assets/quote.png';
 export default {
   aboutUs,
   bg,
+  blade,
   gallery01,
   gallery02,
   gallery03,
