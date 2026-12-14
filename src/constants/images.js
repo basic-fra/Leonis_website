@@ -11,12 +11,13 @@ import L from '../assets/L.png';
 import leonis from '../assets/leonis.png';
 import logoLeonis from '../assets/logoLeonis.png';
 import logoLeonisGold from '../assets/logoLeonisGold.png';
+import logoLion from '../assets/logoLion.png';
 import menuLeonis from '../assets/menuLeonis.png';
 import mealPoster from '../assets/mealPoster.png';
 import ourHistory from '../assets/ourHistory.png';
 import overlaybg from '../assets/overlaybg.png';
-import spoon from '../assets/spoon.svg';
 import welcome from '../assets/welcome.png';
+import spoon from '../assets/spoon.svg';
 import findus from '../assets/findus.png';
 import laurels from '../assets/laurels.png';
 import room from '../assets/room.png';
@@ -37,6 +38,7 @@ export default {
   L,
   logoLeonis,
   logoLeonisGold,
+  logoLion,
   leonis,
   menuLeonis,
   mealPoster,
